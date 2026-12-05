@@ -1,0 +1,11 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  overflow: hidden;
+}
+canvas#game {
+  display: block;
+  margin: 0 auto;
+  background: #05070f;
+}
